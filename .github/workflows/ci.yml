@@ -1,0 +1,47 @@
+name: CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+
+jobs:
+  build-tools:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+          cache: maven
+
+      - name: Build toolchain
+        run: mvn -B -f tools/pom.xml package
+
+      - name: Smoke-test tools
+        run: |
+          java -cp tools/target/matrix-tools.jar matrix.tools.Normalize2 2>&1 | head -5 || true
+          java -cp tools/target/matrix-tools.jar matrix.tools.MergeSources 2>&1 | head -5 || true
+
+      - name: Upload toolchain jar
+        uses: actions/upload-artifact@v4
+        with:
+          name: matrix-tools
+          path: tools/target/matrix-tools.jar
+
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check for committed binaries
+        run: |
+          if git ls-files | grep -E '\.(jar|dll|so|dylib|class)$'; then
+            echo "::error::二进制文件不应提交到仓库"; exit 1
+          fi
+      - name: Check source tree is present
+        run: test -f src/main/java/me/rerere/matrix/Matrix.java
+      - name: Check mapping table is present
+        run: test -s data/normalize.map

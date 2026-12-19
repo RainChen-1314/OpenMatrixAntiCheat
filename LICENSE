@@ -1,0 +1,42 @@
+# 使用条款（Research Use Only）
+
+本项目（以下简称“本仓库”）包含对 **Matrix AntiCheat 7.20.1**（作者 RE / MIYU，
+官网 <https://matrix.rip>）发布的 Java 插件进行**反编译**所得的源码，以及为完成反编译
+而编写的工具链。
+
+## 1. 权利归属
+
+* `src/main/java/**` 中的代码是 Matrix 原作品的衍生内容，**著作权归原作者所有**。
+* 本仓库对这些文件**不授予任何许可**，也不声明任何权利。
+* `tools/`、`scripts/`、`docs/` 中的工具与文档由本仓库作者编写，同样**不授予许可**，
+  仅随本仓库一并提供以供阅读与安全研究。
+
+## 2. 允许的用途
+
+仅限：
+
+* 互操作性与兼容性研究（例如让自己的服务端插件与 Matrix 共存）；
+* 反作弊机制的安全性评估、误报分析与学术讨论；
+* 学习 Java 字节码混淆与反混淆技术。
+
+## 3. 禁止的用途
+
+* 任何形式的商业使用、再分发、二次售卖；
+* 移除授权校验后用于生产环境或对外提供服务；
+* 用于绕过他人服务端的保护措施、制作外挂或规避检测。
+
+## 4. 移除请求
+
+若权利人认为本仓库内容侵犯其权益，请通过仓库 Issue 或邮件联系维护者，
+维护者将在确认后 **24 小时内**删除相关内容并终止分发。
+
+## 5. 免责
+
+本仓库按“现状”提供，不附带任何明示或暗示的担保。使用者自行承担全部风险与责任，
+包括但不限于因使用本仓库内容产生的法律风险、数据损失或服务中断。
+
+---
+
+_This repository contains decompiled sources of a third-party proprietary plugin.
+No license is granted for those files; all rights remain with the original authors.
+Provided strictly for interoperability and security research._

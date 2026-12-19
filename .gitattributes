@@ -1,0 +1,11 @@
+* text=auto
+*.java text linguist-language=Java
+*.md text
+*.ps1 text eol=crlf
+*.sh text eol=lf
+*.yml text eol=lf
+*.tsv text
+*.map text
+src/main/java/**/*.java text
+vendor/*.jar binary
+local/**/*.jar binary

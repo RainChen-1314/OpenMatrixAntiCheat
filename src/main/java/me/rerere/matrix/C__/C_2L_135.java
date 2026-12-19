@@ -1,0 +1,155 @@
+package me.rerere.matrix.C__;
+
+import java.lang.invoke.MethodHandles;
+import java.lang.reflect.Field;
+import me.rerere.matrix._.aq;
+import me.rerere.matrix._.ls;
+import me.rerere.matrix.thirdparty.kotlin.jvm.functions.Function1;
+import me.rerere.matrix.thirdparty.org.jetbrains.annotations.NotNull;
+
+public final class C_2L_135 extends C_2n_164 {
+   private static int fd_0_445;
+   private static final long a = aq.a(-5782055641449192142L, 1451732943523420662L, MethodHandles.lookup().lookupClass()).a(36025933877431L);
+
+   public final void m_6_1202(@NotNull Function1 var1) {
+      this._/* $VF was: 6 */(new Object[0]).add(new C_23_117(var1));
+   }
+
+   public boolean m_6_1204(@NotNull Field param1, long param2) {
+      // $VF: Couldn't be decompiled
+      // Please report this to the Vineflower issue tracker, at https://github.com/Vineflower/vineflower/issues with a copy of the class file (if you have the rights to distribute it!)
+      // java.lang.RuntimeException: parsing failure!
+      //   at org.jetbrains.java.decompiler.modules.decompiler.decompose.DomHelper.parseGraph(DomHelper.java:211)
+      //   at org.jetbrains.java.decompiler.main.rels.MethodProcessor.codeToJava(MethodProcessor.java:174)
+      //
+      // Bytecode:
+      // 00: getstatic me/rerere/matrix/C__/C_2L_135.a J
+      // 03: lload 2
+      // 04: lxor
+      // 05: lstore 2
+      // 06: lload 2
+      // 07: dup2
+      // 08: ldc2_w 46299060714409
+      // 0b: lxor
+      // 0c: lstore 4
+      // 0e: pop2
+      // 0f: aload 0
+      // 10: bipush 0
+      // 11: anewarray 13
+      // 14: invokevirtual me/rerere/matrix/C__/C_2L_135.6 ([Ljava/lang/Object;)Ljava/util/ArrayList;
+      // 17: checkcast java/lang/Iterable
+      // 1a: astore 7
+      // 1c: invokestatic me/rerere/matrix/_/sb.m_6_3533 ()I
+      // 1f: bipush 0
+      // 20: istore 8
+      // 22: istore 6
+      // 24: aload 7
+      // 26: iload 6
+      // 28: ifne 62
+      // 2b: instanceof java/util/Collection
+      // 2e: ifeq 60
+      // 31: goto 38
+      // 34: invokestatic me/rerere/matrix/C__/C_2L_135.a (Lme/rerere/matrix/_/ls;)Lme/rerere/matrix/_/ls;
+      // 37: athrow
+      // 38: aload 7
+      // 3a: checkcast java/util/Collection
+      // 3d: iload 6
+      // 3f: ifne 62
+      // 42: goto 49
+      // 45: invokestatic me/rerere/matrix/C__/C_2L_135.a (Lme/rerere/matrix/_/ls;)Lme/rerere/matrix/_/ls;
+      // 48: athrow
+      // 49: invokeinterface java/util/Collection.isEmpty ()Z 1
+      // 4e: ifeq 60
+      // 51: goto 58
+      // 54: invokestatic me/rerere/matrix/C__/C_2L_135.a (Lme/rerere/matrix/_/ls;)Lme/rerere/matrix/_/ls;
+      // 57: athrow
+      // 58: bipush 1
+      // 59: goto b3
+      // 5c: invokestatic me/rerere/matrix/C__/C_2L_135.a (Lme/rerere/matrix/_/ls;)Lme/rerere/matrix/_/ls;
+      // 5f: athrow
+      // 60: aload 7
+      // 62: invokeinterface java/lang/Iterable.iterator ()Ljava/util/Iterator; 1
+      // 67: astore 9
+      // 69: aload 9
+      // 6b: invokeinterface java/util/Iterator.hasNext ()Z 1
+      // 70: ifeq b2
+      // 73: aload 9
+      // 75: invokeinterface java/util/Iterator.next ()Ljava/lang/Object; 1
+      // 7a: astore 10
+      // 7c: aload 10
+      // 7e: checkcast me/rerere/matrix/C__/C_2n_164
+      // 81: astore 11
+      // 83: bipush 0
+      // 84: istore 12
+      // 86: aload 11
+      // 88: aload 1
+      // 89: lload 4
+      // 8b: bipush 2
+      // 8c: anewarray 13
+      // 8f: dup_x2
+      // 90: dup_x2
+      // 91: pop
+      // 92: invokestatic java/lang/Long.valueOf (J)Ljava/lang/Long;
+      // 95: bipush 1
+      // 96: swap
+      // 97: aastore
+      // 98: dup_x1
+      // 99: swap
+      // 9a: bipush 0
+      // 9b: swap
+      // 9c: aastore
+      // 9d: invokevirtual me/rerere/matrix/C__/C_2n_164.m_6_R0 ([Ljava/lang/Object;)Z
+      // a0: ifne 69
+      // a3: bipush 0
+      // a4: lload 2
+      // a5: lconst_0
+      // a6: lcmp
+      // a7: ifle 84
+      // aa: iload 6
+      // ac: ifne a0
+      // af: goto b3
+      // b2: bipush 1
+      // b3: ireturn
+      // try (20 -> 25): 26 me/rerere/matrix/_/ls
+      // try (23 -> 32): 33 me/rerere/matrix/_/ls
+      // try (28 -> 37): 38 me/rerere/matrix/_/ls
+      // try (35 -> 42): 42 me/rerere/matrix/_/ls
+   }
+
+   public final void m_2_1205(Object[] var1) {
+      int var2 = (Integer)var1[0];
+      this._/* $VF was: 6 */(new Object[0]).add(new C_2s_169(var2));
+   }
+
+   public final void m_2_1206(@NotNull Function1 var1) {
+      this._/* $VF was: 6 */(new Object[0]).add(new C_20_114(var1));
+   }
+
+   public static void m_6_1207(int var0) {
+      fd_0_445 = var0;
+   }
+
+   public static int m_2_1208() {
+      return fd_0_445;
+   }
+
+   public static int m_6_1209() {
+      int var0 = m_2_1208();
+
+      try {
+         return var0 == 0 ? 62 : 0;
+      } catch (ls var1) {
+         throw a(var1);
+      }
+   }
+
+   static {
+      if (m_2_1208() == 0) {
+         m_6_1207(66);
+      }
+   }
+
+   private static ls a(ls var0) {
+      return var0;
+   }
+}

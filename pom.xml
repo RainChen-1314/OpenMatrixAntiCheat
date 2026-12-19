@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+
+  <groupId>io.github.matrix.re</groupId>
+  <artifactId>matrix-decompilation</artifactId>
+  <version>7.20.1</version>
+  <packaging>pom</packaging>
+
+  <name>Matrix 7.20.1 decompilation</name>
+  <description>Decompiled sources and toolchain for the Matrix 7.20.1 anti-cheat plugin</description>
+
+  <modules>
+    <module>tools</module>
+  </modules>
+
+  <properties>
+    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    <maven.compiler.release>17</maven.compiler.release>
+    <asm.version>9.7.1</asm.version>
+  </properties>
+
+  <licenses>
+    <license>
+      <name>Research use only (no license granted)</name>
+      <url>https://github.com/</url>
+      <distribution>manual</distribution>
+    </license>
+  </licenses>
+</project>

@@ -1,0 +1,27 @@
+# NOTICE
+
+## 第三方组件
+
+本仓库 **不包含** 下列二进制文件（均被 `.gitignore` 排除，需要使用者自行获取）：
+
+| 组件 | 用途 | 获取方式 |
+|---|---|---|
+| Matrix 7.20.1 插件 jar | 反编译输入 | 从官方渠道获取，放入 `local/` |
+| Vineflower 1.12.0 | Java 反编译器 | <https://github.com/Vineflower/vineflower> |
+| CFR 0.152 | Java 反编译器 | <https://www.benf.org/other/cfr/> |
+| ASM 9.7.1 | 字节码读写 | Maven Central（`tools/pom.xml` 自动拉取） |
+| Paper API 1.20.4 / BungeeCord API / Velocity API | 编译期依赖 | Maven 仓库（`local/libs/`） |
+
+## 仓库内保留的第三方内容
+
+* `src/main/java/**` 里的 `import me.rerere.matrix.thirdparty.*` 只是原插件 shade
+  进来的 Kotlin、OkHttp、PacketEvents、Gson、Guava 等库的**类名引用**；第三方类本身
+  没有反编译、也不在本仓库内。这些库各自遵循其原始许可。
+* 原生库（`x64-windows.dll` 等）**不在本仓库内**，仅由工具在本地运行时处理。
+
+## 反编译声明
+
+`src/main/java` 由 Vineflower 与 CFR 对原插件字节码反编译、经
+`tools/Normalize2` 规范化标识符后合并而成。文件头部的
+`// $VF: renamed from: ...` 注释记录了原始混淆名，`data/normalize.map`
+提供完整的 类/字段/方法 映射表。

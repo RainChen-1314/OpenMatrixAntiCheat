@@ -1,0 +1,31 @@
+# 构建与反编译中间产物
+build/
+target/
+**/target/
+
+# 本地私有资料（不含在仓库里）
+local/
+
+# 反编译器和 ASM 二进制（用 scripts/fetch-vendor.ps1 获取）
+vendor/*.jar
+vendor/asm/
+
+# IDE / 系统
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.DS_Store
+Thumbs.db
+
+# 编译输出
+*.class
+
+# 日志
+*.log
+!report/*.log
+
+# 反编译临时文件
+*.fixed
+out/
